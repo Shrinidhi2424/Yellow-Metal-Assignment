@@ -7,7 +7,7 @@ This document provides transparent, exhaustive documentation of the artificial i
 ## 1. AI Tools & Environments Used
 
 - **AI Development Environment**: Antigravity IDE (Google DeepMind Advanced Agentic Coding Architecture)
-- **Primary Foundation Models**: Claude 3.7 Sonnet (Thinking Mode) & Gemini 2.5/3.7 Flash
+- **Primary Foundation Models**: Claude 4.6 Sonnet (Thinking Mode) & Gemini 3.7 Flash
 - **Roles Delegated to AI**:
   - Initial 23-phase granular architecture and implementation plan formulation.
   - Scaffolding of layered Express REST API services, Mongoose schemas, and pure validation algorithms.
